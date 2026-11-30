@@ -933,6 +933,23 @@
       "approved_at": "2026-11-23T14:04:55Z"
     },
     {
+      "id": "2026-12-02-instagram-google-checked",
+      "when": "2026-12-02 09:00",
+      "platforms": [
+        "instagram"
+      ],
+      "status": "awaiting_approval",
+      "code": "02-IG",
+      "images": [
+        "posts/2026-12-02-google-checked/02dec-google-checked-1.jpg",
+        "posts/2026-12-02-google-checked/02dec-google-checked-2.jpg"
+      ],
+      "caption": "We checked our outside read against a real account.\n\nBefore launching the Google version of our free check, we read Google's public ad data for an account we run and compared it with the account itself:\n1. Launch and stop dates matched to the day, for every campaign we checked\n2. Performance Max ads show in public data, even though they never appear in the account's own ad report\n3. One search proves nothing: a rival sat above the brand on its own name at 12:15 and was gone by 12:35, so every search now runs three times a day\n4. An ad blocker hid ads in our first test, so every check now runs with it off\n\nFree, on Meta or Google: vizzads.com/competitor-ad-check",
+      "alt": "Vizz Ads card: We checked our outside read against a real account. One search proves nothing.",
+      "badge": "Sync · Instagram added",
+      "change_note": "Sync: every post now goes to all four channels. Same images and caption as 02-FB (approved), now also on Instagram."
+    },
+    {
       "id": "2026-12-03-linkedin-free-first-step",
       "when": "2026-12-03 08:30",
       "platforms": [
@@ -974,6 +991,23 @@
       "approved_at": "2026-11-23T14:04:55Z"
     },
     {
+      "id": "2026-12-04-linkedin-inside-the-check",
+      "when": "2026-12-04 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "code": "04-LI",
+      "images": [
+        "posts/2026-12-04-inside-the-check/04dec-inside-the-check-1.jpg"
+      ],
+      "alt": "Vizz Ads carousel: Inside a Free Competitor Ad Check on Meta and Google. Gaps found for a real UK homeware brand, name withheld.",
+      "badge": "Sync · LinkedIn added",
+      "change_note": "Sync: every post now goes to all four channels. LinkedIn version of 04-IGFB (approved).",
+      "linkedin_text": "We ran a Free Competitor Ad Check on a real UK homeware brand (name withheld) against three rivals, on Meta and Google.\n\nWhat it found:\n\n→ Christmas: one rival had Christmas in 37 of its 40 live Meta ads. The brand had it in 7 of 175\n→ Delivery: its homepage offers delivery before Christmas. None of its 175 Meta ads were seen promising it\n→ Pace: over 30 days on Google, each rival put out 57 or more new ads. The brand put out 7\n→ Video: it runs 9 live Google video ads. Its rivals run 26 to 222\n\nNone of this needed access to the ad account. Every gap is counted from the ad versions each platform shows in public, with one test to close it.\n\nAt @Vizz Ads the check is free and takes 48 hours: vizzads.com/competitor-ad-check\n\nWhich of these would you check in your own account first?",
+      "page_reshare": "What a free check found for a real UK homeware brand on Meta and Google, without touching the ad account."
+    },
+    {
       "id": "2026-12-04-inside-the-check",
       "when": "2026-12-04 09:00",
       "platforms": [
@@ -996,6 +1030,45 @@
       ],
       "change_note": "Updated 23 Nov: real test data (homeware brand, name withheld) instead of the made-up sample.",
       "approved_at": "2026-11-23T14:04:55Z"
+    },
+    {
+      "id": "2026-12-07-linkedin-five-checks",
+      "when": "2026-12-07 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "code": "07-LI",
+      "images": [
+        "posts/2026-12-07-five-checks/07dec-five-checks-1.jpg"
+      ],
+      "alt": "Vizz Ads card: 5 things we check before looking at a single campaign: tracking, the goal, structure, creative, reach.",
+      "badge": "Catch-up · first ran 23 Oct",
+      "change_note": "Catch-up: ran on Instagram + Facebook on 23 Oct, never on LinkedIn or X. Re-made in the new colours; old Free Health Check close replaced.",
+      "linkedin_text": "Before we look at a single campaign in a new ad account, we check five things. Get any of them wrong and the campaign numbers can't be trusted.\n\n→ Tracking\nIs it telling the truth? One real test order, traced through every platform.\n\n→ The goal\nWhat does the business actually need: return on ad spend, new customers or profit? Agree one before anything else.\n\n→ Structure\nToo many ad sets, and nothing gets enough data to learn. Fewer, bigger ad sets learn faster.\n\n→ Creative\nHow old is your best ad? If it's six months old, new ones are overdue.\n\n→ Reach\nWho is it really reaching? Great returns can just be people who'd have bought anyway. Check new vs returning customers.\n\nNone of these needs outside help. Any founder can run them in an afternoon. It's how every @Vizz Ads account starts.\n\nWhich one would worry you most?",
+      "page_reshare": "Five things we check before looking at a single campaign. Any founder can run them in an afternoon.",
+      "x_text": "5 things we check before looking at a single campaign:\n\n→ Is tracking telling the truth?\n→ What does the business need?\n→ Is the structure too split?\n→ How old is your best ad?\n→ New or returning buyers?\n\nAny founder can run these in an afternoon.",
+      "x_images": [
+        "posts/2026-12-07-five-checks/07dec-five-checks-1.jpg",
+        "posts/2026-12-07-five-checks/07dec-five-checks-2.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-07-instagram-google-deep-audit",
+      "when": "2026-12-07 09:00",
+      "platforms": [
+        "instagram"
+      ],
+      "status": "awaiting_approval",
+      "code": "07-IG",
+      "images": [
+        "posts/2026-11-30-google-deep-audit/30nov-google-deep-audit-1.jpg",
+        "posts/2026-11-30-google-deep-audit/30nov-google-deep-audit-2.jpg"
+      ],
+      "caption": "How much of your Performance Max is your own name?\n\nOur Ad Account Deep Audit now covers Google. With read-only access, each campaign is judged on the job it was set up to do:\n1. Your brand name and Performance Max\n2. Category searches and video\n3. A set-up check, each area rated red, amber or green\n4. A 90-day plan and three tests\n\nHow much of yours is your own name?",
+      "alt": "Vizz Ads card: How much of your Performance Max is your own name? A sample Google Ad Account Deep Audit for a made-up brand.",
+      "badge": "Catch-up · first ran 30 Nov",
+      "change_note": "Catch-up: the Performance Max post ran on LinkedIn, Facebook and X on 30 Nov, not Instagram. Same images and caption."
     },
     {
       "id": "2026-12-08-linkedin-ai-and-people",
@@ -1072,6 +1145,23 @@
       ]
     },
     {
+      "id": "2026-12-11-linkedin-three-gaps",
+      "when": "2026-12-11 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "code": "11-LI",
+      "images": [
+        "posts/2026-12-11-three-gaps/11dec-three-gaps-1.jpg"
+      ],
+      "alt": "Vizz Ads carousel: 3 gaps we find again and again. Which one is yours?",
+      "badge": "Sync · LinkedIn added",
+      "change_note": "Sync: every post now goes to all four channels. LinkedIn version of 11-IGFB.",
+      "linkedin_text": "When we read a brand's live ads against its rivals', on Meta and on Google, the same 3 gaps keep coming up:\n\n→ Your best claim isn't in your ads\nThe line your homepage leads with (free delivery, a guarantee, a low fee) isn't seen in any ad.\n\n→ Rivals on your own name\nSearch your brand on Google and a rival's ad is often right there, sometimes above yours.\n\n→ Too few new ads\nRivals put out dozens of new ads a month. Many brands put out a handful.\n\nEach one is fixable this week.\n\nAt @Vizz Ads we'll show you which ones apply to you, free, against up to three rivals, in 48 hours: vizzads.com/competitor-ad-check\n\nWhich one is yours?",
+      "page_reshare": "The 3 gaps we find again and again when we read a brand's ads against its rivals', on Meta and Google."
+    },
+    {
       "id": "2026-12-11-three-gaps",
       "when": "2026-12-11 09:00",
       "platforms": [
@@ -1092,6 +1182,23 @@
         "posts/2026-12-11-three-gaps/11dec-three-gaps-1.jpg",
         "posts/2026-12-11-three-gaps/11dec-three-gaps-2.jpg"
       ]
+    },
+    {
+      "id": "2026-12-14-linkedin-tired-or-wrong-audience",
+      "when": "2026-12-14 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "code": "14-LI",
+      "images": [
+        "posts/2026-12-14-tired-or-wrong-audience/14dec-tired-or-wrong-audience-1.jpg"
+      ],
+      "alt": "Vizz Ads card: Results dropping? Tired ad, or wrong audience? Two different problems, two different fixes.",
+      "badge": "Catch-up · first ran 30 Oct",
+      "change_note": "Catch-up: ran on Instagram, Facebook and X on 30 Oct, never on LinkedIn. Re-made in the new colours.",
+      "linkedin_text": "Results dropping on an ad that used to work? It's usually one of two problems, and they need different fixes.\n\n→ The ad is tired\nThe same people keep seeing it, and clicks are falling. Fix: a new idea, not new colours on the old one.\n\n→ It's reaching the wrong people\nNew people ignore it from day one. Fix: sharpen the message before you change who sees it.\n\nThey look alike in the numbers. Treat a tired ad as an audience problem and you change who sees an ad that's simply worn out. Treat a wrong-audience problem as a tired ad and you make new ads that miss in the same way.\n\nAt @Vizz Ads we work out which one it is before changing anything.\n\nWhich one is yours right now?",
+      "page_reshare": "Tired ad or wrong audience? Two problems that look alike in the numbers and need different fixes."
     }
   ]
 }
