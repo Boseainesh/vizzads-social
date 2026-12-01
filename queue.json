@@ -855,7 +855,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "01-LI",
       "images": [
         "posts/2026-12-01-creative-engine/01dec-creative-engine-1.jpg"
@@ -864,7 +864,11 @@
       "linkedin_text": "Most AI ad pictures fall down on the words: wrong font, a misspelt offer, a price that's slightly off.\n\nSo at @Vizz Ads we split the job in two.\n\n→ AI makes the picture\nEvery picture starts as a checked brief, and the AI leaves space for the words but draws none of them.\n\n→ We set the words\nHeadline, offer and button go on afterwards, in the brand's own fonts, the same way every time.\n\n→ Every word gets read back\nAn automatic check confirms every line and every number before a person looks at it.\n\nThe result: when an offer or a legal line changes, we change the words, not the picture. It works the same for Meta ads and for Google's image and Performance Max ads.\n\nWhat slows down your new ads the most?",
       "page_reshare": "Most AI ad pictures fall down on the words. Here's how we keep the picture and the words apart.",
       "change_note": "Updated today: one line added so it covers Meta and Google.",
-      "approved_at": "2026-11-23T14:04:55Z"
+      "approved_at": "2026-11-23T14:04:55Z",
+      "posted": {
+        "linkedin": "urn:li:share:7533447876387979264"
+      },
+      "posted_at": "2026-12-01 08:32"
     },
     {
       "id": "2026-12-01-creative-engine",
