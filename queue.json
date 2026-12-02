@@ -905,7 +905,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "02-LI",
       "images": [
         "posts/2026-12-02-google-checked/02dec-google-checked-1.jpg"
@@ -915,7 +915,11 @@
       "page_reshare": "We checked our outside read of Google ads against a real account. Launch and stop dates matched to the day.",
       "badge": "Google · new",
       "urgent_label": "Google: we checked our outside read against a real account · LinkedIn",
-      "approved_at": "2026-11-23T14:04:55Z"
+      "approved_at": "2026-11-23T14:04:55Z",
+      "posted": {
+        "linkedin": "urn:li:share:7533818101134725122"
+      },
+      "posted_at": "2026-12-02 09:03"
     },
     {
       "id": "2026-12-02-google-checked",
@@ -923,7 +927,7 @@
       "platforms": [
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "02-FB",
       "images": [
         "posts/2026-12-02-google-checked/02dec-google-checked-1.jpg",
@@ -939,7 +943,11 @@
       ],
       "badge": "Google · new",
       "urgent_label": "Google: we checked our outside read against a real account · Facebook + X",
-      "approved_at": "2026-11-23T14:04:55Z"
+      "approved_at": "2026-11-23T14:04:55Z",
+      "posted": {
+        "facebook": "662761746930877_122192317496977882"
+      },
+      "posted_at": "2026-12-02 09:03"
     },
     {
       "id": "2026-12-02-instagram-google-checked",
@@ -947,7 +955,7 @@
       "platforms": [
         "instagram"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "02-IG",
       "images": [
         "posts/2026-12-02-google-checked/02dec-google-checked-1.jpg",
@@ -957,7 +965,11 @@
       "alt": "Vizz Ads card: We checked our outside read against a real account. One search proves nothing.",
       "badge": "Sync · Instagram added",
       "change_note": "Sync: every post now goes to all four channels. Same images and caption as 02-FB (approved), now also on Instagram.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "instagram": "18094652609289440"
+      },
+      "posted_at": "2026-12-02 09:03"
     },
     {
       "id": "2026-12-03-linkedin-free-first-step",
