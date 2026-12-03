@@ -977,7 +977,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "03-LI",
       "images": [
         "posts/2026-12-03-free-first-step/03dec-free-first-step-1.jpg"
@@ -986,7 +986,11 @@
       "linkedin_text": "We rebuilt the @Vizz Ads website around one idea: you should see what we'd find before you pay us anything.\n\nSo there are now three steps, the first one is free, and each one now works for Meta, Google or both:\n\n→ Free Competitor Ad Check\nYour live ads against up to three rivals'. On Google, we also search your name and your category three times across a day. 3 gaps, 3 tests, in 48 hours. No card, no access to your ad account.\n\n→ Ad Creative Analysis\nA deeper read of every live ad, yours and your rivals', with a list of what to change first.\n\n→ Ad Account Deep Audit\nInside the account, judged on your own sales records: what worked, what failed, what was never tried, and a 90-day plan.\n\nStart outside your account. Go inside only when it's worth it.\n\nThe free check is at vizzads.com/competitor-ad-check",
       "page_reshare": "You should see what we'd find before you pay us anything. That's why the first step on our new website is free, on Meta, Google or both.",
       "change_note": "Updated today: now says Meta, Google or both (text and slide 2).",
-      "approved_at": "2026-11-23T14:04:55Z"
+      "approved_at": "2026-11-23T14:04:55Z",
+      "posted": {
+        "linkedin": "urn:li:share:7534172747669831680"
+      },
+      "posted_at": "2026-12-03 08:32"
     },
     {
       "id": "2026-12-03-free-first-step",
