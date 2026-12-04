@@ -1027,7 +1027,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "04-LI",
       "images": [
         "posts/2026-12-04-inside-the-check/04dec-inside-the-check-1.jpg"
@@ -1037,7 +1037,11 @@
       "change_note": "Sync: every post now goes to all four channels. LinkedIn version of 04-IGFB (approved).",
       "linkedin_text": "We ran a Free Competitor Ad Check on a real UK homeware brand (name withheld) against three rivals, on Meta and Google.\n\nWhat it found:\n\n→ Christmas: one rival had Christmas in 37 of its 40 live Meta ads. The brand had it in 7 of 175\n→ Delivery: its homepage offers delivery before Christmas. None of its 175 Meta ads were seen promising it\n→ Pace: over 30 days on Google, each rival put out 57 or more new ads. The brand put out 7\n→ Video: it runs 9 live Google video ads. Its rivals run 26 to 222\n\nNone of this needed access to the ad account. Every gap is counted from the ad versions each platform shows in public, with one test to close it.\n\nAt @Vizz Ads the check is free and takes 48 hours: vizzads.com/competitor-ad-check\n\nWhich of these would you check in your own account first?",
       "page_reshare": "What a free check found for a real UK homeware brand on Meta and Google, without touching the ad account.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "linkedin": "urn:li:share:7534534979184254976"
+      },
+      "posted_at": "2026-12-04 08:32"
     },
     {
       "id": "2026-12-04-inside-the-check",
