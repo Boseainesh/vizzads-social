@@ -1050,7 +1050,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "04-IGFB",
       "images": [
         "posts/2026-12-04-inside-the-check/04dec-inside-the-check-1.jpg",
@@ -1065,7 +1065,12 @@
         "posts/2026-12-04-inside-the-check/04dec-inside-the-check-2.jpg"
       ],
       "change_note": "Updated 23 Nov: real test data (homeware brand, name withheld) instead of the made-up sample.",
-      "approved_at": "2026-11-23T14:04:55Z"
+      "approved_at": "2026-11-23T14:04:55Z",
+      "posted": {
+        "instagram": "18588147274073974",
+        "facebook": "662761746930877_122192614514977882"
+      },
+      "posted_at": "2026-12-04 09:02"
     },
     {
       "id": "2026-12-07-linkedin-five-checks",
