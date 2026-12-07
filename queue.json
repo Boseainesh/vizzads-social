@@ -1078,7 +1078,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "07-LI",
       "images": [
         "posts/2026-12-07-five-checks/07dec-five-checks-1.jpg"
@@ -1093,7 +1093,11 @@
         "posts/2026-12-07-five-checks/07dec-five-checks-1.jpg",
         "posts/2026-12-07-five-checks/07dec-five-checks-2.jpg"
       ],
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "linkedin": "urn:li:share:7535629890000289792"
+      },
+      "posted_at": "2026-12-07 09:02"
     },
     {
       "id": "2026-12-07-instagram-google-deep-audit",
@@ -1101,7 +1105,7 @@
       "platforms": [
         "instagram"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "07-IG",
       "images": [
         "posts/2026-11-30-google-deep-audit/30nov-google-deep-audit-1.jpg",
@@ -1111,7 +1115,11 @@
       "alt": "Vizz Ads card: How much of your Performance Max is your own name? A sample Google Ad Account Deep Audit for a made-up brand.",
       "badge": "Catch-up · first ran 30 Nov",
       "change_note": "Catch-up: the Performance Max post ran on LinkedIn, Facebook and X on 30 Nov, not Instagram. Same images and caption.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "instagram": "18005087316001100"
+      },
+      "posted_at": "2026-12-07 09:02"
     },
     {
       "id": "2026-12-08-linkedin-ai-and-people",
