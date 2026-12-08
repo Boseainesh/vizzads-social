@@ -1127,7 +1127,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "08-LI",
       "images": [
         "posts/2026-12-08-ai-and-people/08dec-ai-and-people-1.jpg"
@@ -1135,7 +1135,11 @@
       "alt": "Vizz Ads card: AI does the reading. A person makes the call.",
       "linkedin_text": "We use AI all through how we run ads. A person still makes every call that matters.\n\nWhere AI does the work:\n→ Reading every live ad a brand and its rivals run, on Meta and Google. Not a sample\n→ Running Google searches on your name and your category three times across a day, because one search proves nothing\n→ Making ad pictures, with the words set separately in the brand's own fonts\n→ Fact-checking each report with a second, separate check before anyone reads it\n\nWhere a person decides:\n→ Which findings matter, and what to test first\n→ Every report and email, read before it reaches you\n→ What changes in an ad account, and when\n\nAI makes the reading fast and complete. The judgement stays with people at @Vizz Ads.\n\nEven this post: drafted with AI, approved by me before it went out.\n\nWhere would you trust AI with your ads, and where wouldn't you?",
       "page_reshare": "How we use AI to read ads at full scale, and where a person still makes every call.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "linkedin": "urn:li:share:7535984476846346240"
+      },
+      "posted_at": "2026-12-08 08:31"
     },
     {
       "id": "2026-12-08-ai-and-people",
