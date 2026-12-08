@@ -1273,14 +1273,15 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "15-LI",
       "images": [
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg"
       ],
       "alt": "Vizz Ads card: After your last delivery date, what do your ads say?",
       "linkedin_text": "Your last Christmas delivery date is days away. After it passes, most ads keep saying \"order in time for Christmas\" for another week.\n\nFour changes for the quiet week, on Meta and Google:\n\n→ Switch off anything dated\n\"Order by\" ads, sale end dates, Christmas delivery promises. Check Google search ad headlines and Performance Max images too, not just Meta.\n\n→ Keep your brand search on\nPeople still search your name between Christmas and New Year. Switch it off and a rival's ad can take the top spot.\n\n→ Point people to what still works\nGift cards, click and collect, or an early look at the January sale.\n\n→ Build January's ads now\nUse the quiet days to get new ideas ready, so they go live in the first week of January, not the third.\n\nMost of these take minutes. If you'd like a second pair of eyes, that's what we do at @Vizz Ads.\n\nWhat do your ads do the week after your last delivery date?",
-      "page_reshare": "Your last Christmas delivery date is close. Four changes for your ads in the quiet week that follows, on Meta and Google."
+      "page_reshare": "Your last Christmas delivery date is close. Four changes for your ads in the quiet week that follows, on Meta and Google.",
+      "approved_at": "2026-12-08 12:20"
     },
     {
       "id": "2026-12-15-quiet-week",
@@ -1289,7 +1290,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "15-IGFB",
       "images": [
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg",
@@ -1302,7 +1303,8 @@
       "x_images": [
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg",
         "posts/2026-12-15-quiet-week/15dec-quiet-week-2.jpg"
-      ]
+      ],
+      "approved_at": "2026-12-08 12:20"
     },
     {
       "id": "2026-12-17-linkedin-keep-refresh-stop",
@@ -1310,14 +1312,15 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "17-LI",
       "images": [
         "posts/2026-12-17-keep-refresh-stop/17dec-keep-refresh-stop-1.jpg"
       ],
       "alt": "Vizz Ads card: Keep, refresh or stop. Sort every season ad before January.",
       "linkedin_text": "Not every Black Friday and Christmas ad deserves a January.\n\nBefore the new year, sort every season ad into one of three piles, on Meta and Google:\n\n→ Keep\nIt won on a lasting idea: the product, the proof, the problem it solves. Swap the sale line for an everyday one and it carries on into January.\n\n→ Refresh\nThe idea is right but the ad is tired: the same people keep seeing it and clicks are falling. Keep the idea, make a new picture.\n\n→ Stop\nIt only worked because of the discount, or it names a date, Black Friday or Christmas. On Google, that includes sale lines in search ad headlines and sale images in Performance Max.\n\nThese are the same gates every ad passes at @Vizz Ads before more money goes behind it.\n\nWant to see which ideas your rivals are running right now? The Free Competitor Ad Check shows you, in 48 hours: vizzads.com/competitor-ad-check",
-      "page_reshare": "Keep, refresh or stop: how to sort every Black Friday and Christmas ad before January, on Meta and Google."
+      "page_reshare": "Keep, refresh or stop: how to sort every Black Friday and Christmas ad before January, on Meta and Google.",
+      "approved_at": "2026-12-08 12:20"
     },
     {
       "id": "2026-12-17-keep-refresh-stop",
@@ -1326,7 +1329,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "17-IGFB",
       "images": [
         "posts/2026-12-17-keep-refresh-stop/17dec-keep-refresh-stop-1.jpg",
@@ -1339,7 +1342,8 @@
       "x_images": [
         "posts/2026-12-17-keep-refresh-stop/17dec-keep-refresh-stop-1.jpg",
         "posts/2026-12-17-keep-refresh-stop/17dec-keep-refresh-stop-2.jpg"
-      ]
+      ],
+      "approved_at": "2026-12-08 12:20"
     },
     {
       "id": "2026-12-18-linkedin-year-end",
@@ -1347,14 +1351,15 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "18-LI",
       "images": [
         "posts/2026-12-18-year-end/18dec-year-end-1.jpg"
       ],
       "alt": "Vizz Ads card: What we built this year.",
       "linkedin_text": "Vizz Ads started in February. Ten months on, this is what we've built:\n\n→ A Free Competitor Ad Check: your live ads next to up to three rivals', with the three biggest gaps and a test for each, in 48 hours\n→ An Ad Creative Analysis that reads every ad you're running and counts what it says\n→ An Ad Account Deep Audit, with a 90-day plan\n→ A Creative Engine: AI makes the pictures, we set the words in the brand's own fonts\n→ Ad gates and a Monday checklist, so every account is run the same way each week\n\nAll of it now works on Meta and on Google.\n\nThank you to everyone who read, commented or got in touch this year. It made the work better.\n\nIf you'd like to start 2027 knowing where your rivals' ads are ahead of yours, the first step is free: vizzads.com/competitor-ad-check\n\nHave a good Christmas, from all of us at @Vizz Ads.",
-      "page_reshare": "Ten months of Vizz Ads: what we built this year, on Meta and Google, and a thank you."
+      "page_reshare": "Ten months of Vizz Ads: what we built this year, on Meta and Google, and a thank you.",
+      "approved_at": "2026-12-08 12:20"
     },
     {
       "id": "2026-12-18-year-end",
@@ -1363,7 +1368,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "code": "18-IGFB",
       "images": [
         "posts/2026-12-18-year-end/18dec-year-end-1.jpg",
@@ -1376,7 +1381,8 @@
       "x_images": [
         "posts/2026-12-18-year-end/18dec-year-end-1.jpg",
         "posts/2026-12-18-year-end/18dec-year-end-2.jpg"
-      ]
+      ],
+      "approved_at": "2026-12-08 12:20"
     }
   ]
 }
