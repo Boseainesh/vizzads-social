@@ -1148,7 +1148,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "08-IGFB",
       "images": [
         "posts/2026-12-08-ai-and-people/08dec-ai-and-people-1.jpg",
@@ -1162,7 +1162,12 @@
         "posts/2026-12-08-ai-and-people/08dec-ai-and-people-1.jpg",
         "posts/2026-12-08-ai-and-people/08dec-ai-and-people-2.jpg"
       ],
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "instagram": "18387033667242137",
+        "facebook": "662761746930877_122193240674977882"
+      },
+      "posted_at": "2026-12-08 09:02"
     },
     {
       "id": "2026-12-10-linkedin-creative-analysis",
