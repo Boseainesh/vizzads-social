@@ -1246,7 +1246,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "11-IGFB",
       "images": [
         "posts/2026-12-11-three-gaps/11dec-three-gaps-1.jpg",
@@ -1260,7 +1260,12 @@
         "posts/2026-12-11-three-gaps/11dec-three-gaps-1.jpg",
         "posts/2026-12-11-three-gaps/11dec-three-gaps-2.jpg"
       ],
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "instagram": "18101665040496003",
+        "facebook": "662761746930877_122193720974977882"
+      },
+      "posted_at": "2026-12-11 09:02"
     },
     {
       "id": "2026-12-14-linkedin-tired-or-wrong-audience",
