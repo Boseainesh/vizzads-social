@@ -1223,7 +1223,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "11-LI",
       "images": [
         "posts/2026-12-11-three-gaps/11dec-three-gaps-1.jpg"
@@ -1233,7 +1233,11 @@
       "change_note": "Sync: every post now goes to all four channels. LinkedIn version of 11-IGFB.",
       "linkedin_text": "When we read a brand's live ads against its rivals', on Meta and on Google, the same 3 gaps keep coming up:\n\n→ Your best claim isn't in your ads\nThe line your homepage leads with (free delivery, a guarantee, a low fee) isn't seen in any ad.\n\n→ Rivals on your own name\nSearch your brand on Google and a rival's ad is often right there, sometimes above yours.\n\n→ Too few new ads\nRivals put out dozens of new ads a month. Many brands put out a handful.\n\nEach one is fixable this week.\n\nAt @Vizz Ads we'll show you which ones apply to you, free, against up to three rivals, in 48 hours: vizzads.com/competitor-ad-check\n\nWhich one is yours?",
       "page_reshare": "The 3 gaps we find again and again when we read a brand's ads against its rivals', on Meta and Google.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "linkedin": "urn:li:share:7537071682780336130"
+      },
+      "posted_at": "2026-12-11 08:31"
     },
     {
       "id": "2026-12-11-three-gaps",
