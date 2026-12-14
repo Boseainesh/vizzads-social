@@ -1273,7 +1273,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "14-LI",
       "images": [
         "posts/2026-12-14-tired-or-wrong-audience/14dec-tired-or-wrong-audience-1.jpg"
@@ -1283,7 +1283,11 @@
       "change_note": "Catch-up: ran on Instagram, Facebook and X on 30 Oct, never on LinkedIn. Re-made in the new colours.",
       "linkedin_text": "Results dropping on an ad that used to work? It's usually one of two problems, and they need different fixes.\n\n→ The ad is tired\nThe same people keep seeing it, and clicks are falling. Fix: a new idea, not new colours on the old one.\n\n→ It's reaching the wrong people\nNew people ignore it from day one. Fix: sharpen the message before you change who sees it.\n\nThey look alike in the numbers. Treat a tired ad as an audience problem and you change who sees an ad that's simply worn out. Treat a wrong-audience problem as a tired ad and you make new ads that miss in the same way.\n\nAt @Vizz Ads we work out which one it is before changing anything.\n\nWhich one is yours right now?",
       "page_reshare": "Tired ad or wrong audience? Two problems that look alike in the numbers and need different fixes.",
-      "approved_at": "2026-11-30T15:58:14Z"
+      "approved_at": "2026-11-30T15:58:14Z",
+      "posted": {
+        "linkedin": "urn:li:share:7538166595962028033"
+      },
+      "posted_at": "2026-12-14 09:02"
     },
     {
       "id": "2026-12-15-linkedin-quiet-week",
