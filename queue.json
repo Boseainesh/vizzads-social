@@ -855,7 +855,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "01-LI",
       "images": [
         "posts/2026-12-01-creative-engine/01dec-creative-engine-1.jpg"
@@ -868,7 +868,7 @@
       "posted": {
         "linkedin": "urn:li:share:7533447876387979264"
       },
-      "posted_at": "2026-12-01 08:32"
+      "posted_at": "2026-12-15 17:33"
     },
     {
       "id": "2026-12-01-creative-engine",
@@ -877,7 +877,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "01-IGFB",
       "images": [
         "posts/2026-12-01-creative-engine/01dec-creative-engine-1.jpg",
@@ -897,7 +897,7 @@
         "instagram": "17978595780137502",
         "facebook": "662761746930877_122192153702977882"
       },
-      "posted_at": "2026-12-01 09:03"
+      "posted_at": "2026-12-15 17:33"
     },
     {
       "id": "2026-12-02-linkedin-google-checked",
