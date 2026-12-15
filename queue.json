@@ -1461,13 +1461,14 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
       ],
       "alt": "Vizz Ads festive card: Merry Christmas from Vizz Ads.",
       "linkedin_text": "Merry Christmas from all of us at @Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. It's been our first one, and every comment and message meant a lot.\n\nWe're taking a proper break. Back with new posts on 4 January.",
-      "page_reshare": "Merry Christmas from all of us at Vizz Ads. Thank you for a brilliant first year."
+      "page_reshare": "Merry Christmas from all of us at Vizz Ads. Thank you for a brilliant first year.",
+      "approved_at": "2026-12-15 18:25"
     },
     {
       "id": "2026-12-25-merry-christmas",
@@ -1477,7 +1478,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
       ],
@@ -1487,7 +1488,8 @@
       "x_text": "Merry Christmas from Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. Back with new posts on 4 January.",
       "x_images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
-      ]
+      ],
+      "approved_at": "2026-12-15 18:25"
     },
     {
       "id": "2027-01-01-linkedin-happy-new-year",
@@ -1496,13 +1498,14 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
       "alt": "Vizz Ads festive card: Happy New Year from Vizz Ads.",
       "linkedin_text": "Happy New Year from all of us at @Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google.\n\nNew posts start again on Monday 4 January. See you then.",
-      "page_reshare": "Happy New Year from all of us at Vizz Ads. Here's to a year of ads that pay their way."
+      "page_reshare": "Happy New Year from all of us at Vizz Ads. Here's to a year of ads that pay their way.",
+      "approved_at": "2026-12-15 18:25"
     },
     {
       "id": "2027-01-01-happy-new-year",
@@ -1512,7 +1515,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
@@ -1522,7 +1525,8 @@
       "x_text": "Happy New Year from Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google. New posts from 4 January.",
       "x_images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
-      ]
+      ],
+      "approved_at": "2026-12-15 18:25"
     }
   ]
 }
