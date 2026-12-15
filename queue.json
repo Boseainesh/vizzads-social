@@ -1316,7 +1316,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "15-IGFB",
       "images": [
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg",
@@ -1330,7 +1330,12 @@
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg",
         "posts/2026-12-15-quiet-week/15dec-quiet-week-2.jpg"
       ],
-      "approved_at": "2026-12-08 12:20"
+      "approved_at": "2026-12-08 12:20",
+      "posted": {
+        "instagram": "17960250264270413",
+        "facebook": "662761746930877_122194313432977882"
+      },
+      "posted_at": "2026-12-15 09:02"
     },
     {
       "id": "2026-12-17-linkedin-keep-refresh-stop",
