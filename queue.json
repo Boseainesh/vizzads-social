@@ -1295,7 +1295,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "15-LI",
       "images": [
         "posts/2026-12-15-quiet-week/15dec-quiet-week-1.jpg"
@@ -1303,7 +1303,11 @@
       "alt": "Vizz Ads card: After your last delivery date, what do your ads say?",
       "linkedin_text": "Your last Christmas delivery date is days away. After it passes, most ads keep saying \"order in time for Christmas\" for another week.\n\nFour changes for the quiet week, on Meta and Google:\n\n→ Switch off anything dated\n\"Order by\" ads, sale end dates, Christmas delivery promises. Check Google search ad headlines and Performance Max images too, not just Meta.\n\n→ Keep your brand search on\nPeople still search your name between Christmas and New Year. Switch it off and a rival's ad can take the top spot.\n\n→ Point people to what still works\nGift cards, click and collect, or an early look at the January sale.\n\n→ Build January's ads now\nUse the quiet days to get new ideas ready, so they go live in the first week of January, not the third.\n\nMost of these take minutes. If you'd like a second pair of eyes, that's what we do at @Vizz Ads.\n\nWhat do your ads do the week after your last delivery date?",
       "page_reshare": "Your last Christmas delivery date is close. Four changes for your ads in the quiet week that follows, on Meta and Google.",
-      "approved_at": "2026-12-08 12:20"
+      "approved_at": "2026-12-08 12:20",
+      "posted": {
+        "linkedin": "urn:li:share:7538521297925083137"
+      },
+      "posted_at": "2026-12-15 08:32"
     },
     {
       "id": "2026-12-15-quiet-week",
