@@ -1414,6 +1414,43 @@
         "posts/2026-12-18-year-end/18dec-year-end-2.jpg"
       ],
       "approved_at": "2026-12-08 12:20"
+    },
+    {
+      "id": "2026-12-22-linkedin-boxing-day",
+      "code": "22-LI",
+      "when": "2026-12-22 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg"
+      ],
+      "alt": "Vizz Ads card: The January sales start on Boxing Day.",
+      "linkedin_text": "The January sales start on Boxing Day. Most ad accounts are still asleep.\n\nShoppers are back on their phones on the 26th, gift cards and Christmas money in hand. If you're logging off this week, three things to set before you go, on Meta and Google:\n\n→ Schedule your sale ads for the 26th\nBuild them now and set the start date, so they go live without you.\n\n→ Take out Christmas dates\nAny ad still saying \"order in time for Christmas\" should stop on the 24th.\n\n→ Keep brand search running\nPeople who saw you in December will search your name in the sales. Make sure you're the one they find.\n\nThen switch off and enjoy it. Merry Christmas from all of us at @Vizz Ads, and thank you for reading this year.",
+      "page_reshare": "The January sales start on Boxing Day. Three things to set before you log off, on Meta and Google. Merry Christmas from Vizz Ads."
+    },
+    {
+      "id": "2026-12-22-boxing-day",
+      "code": "22-IGFB",
+      "when": "2026-12-22 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg",
+        "posts/2026-12-22-boxing-day/22dec-boxing-day-2.jpg"
+      ],
+      "alt": "Vizz Ads carousel: The January sales start on Boxing Day. Three things to set before the break.",
+      "caption": "The January sales start on Boxing Day. Most ad accounts are still asleep.\n\nThree things to set before you log off:\n1. Schedule your sale ads for the 26th\n2. Take out Christmas dates\n3. Keep brand search running\n\nThen switch off and enjoy it. Merry Christmas from Vizz Ads.\n\n#metaads #googleads #boxingday #ukbusiness #vizzads",
+      "facebook_caption": "The January sales start on Boxing Day. Most ad accounts are still asleep.\n\nThree things to set before you log off:\n1. Schedule your sale ads for the 26th\n2. Take out Christmas dates\n3. Keep brand search running\n\nThen switch off and enjoy it. Merry Christmas from Vizz Ads.",
+      "x_text": "The January sales start on Boxing Day. Most ad accounts are still asleep.\n\nBefore you log off:\n→ Schedule sale ads for the 26th\n→ Take out Christmas dates\n→ Keep brand search running\n\nMerry Christmas from Vizz Ads.",
+      "x_images": [
+        "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg",
+        "posts/2026-12-22-boxing-day/22dec-boxing-day-2.jpg"
+      ]
     }
   ]
 }
