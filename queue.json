@@ -7,14 +7,14 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "posted",
+      "status": "approved",
       "images": [
         "posts/2026-10-22-competitor-tracking/22oct-competitor-tracking.jpg"
       ],
       "linkedin_text": "A peek at something we've built in-house at @Vizz Ads.\n\nFor every client, we track what their competitors are running on Meta. Every live ad, grouped by idea, sorted by format, hook and offer.\n\nThis one (brand anonymised) took about five minutes to read and told us:\n\n→ Their competitor is running far more video than static\n→ The same three hooks show up again and again\n→ They've quietly been leaning on discount offers\n\nThat's a creative brief, written by the market.\n\nMost ad partners check competitors once, at the pitch, and never again. Day-to-day account work always wins over \"we'll look at that later\".\n\nSo we built it to run without anyone having to remember.\n\nWhat do you check about your competitors, and how often?",
       "alt": "Vizz Ads card: A creative brief, written by the market.",
       "code": "22-LI",
-      "approved_at": "2026-10-21 17:11 UTC",
+      "approved_at": "2026-12-15 17:28",
       "posted": {
         "linkedin": "urn:li:share:7518937165028941825"
       },
@@ -28,7 +28,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "posted",
+      "status": "approved",
       "images": [
         "posts/2026-10-22-competitor-tracking/22oct-competitor-tracking.jpg"
       ],
@@ -39,7 +39,7 @@
         "posts/2026-10-22-competitor-tracking/22oct-competitor-tracking.jpg"
       ],
       "code": "22-IGFB",
-      "approved_at": "2026-10-21 17:11 UTC",
+      "approved_at": "2026-12-15 17:28",
       "posted": {
         "instagram": "18159253675503084",
         "facebook": "122185396688977882"
@@ -1422,13 +1422,14 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg"
       ],
       "alt": "Vizz Ads card: The January sales start on Boxing Day.",
       "linkedin_text": "The January sales start on Boxing Day. Most ad accounts are still asleep.\n\nShoppers are back on their phones on the 26th, gift cards and Christmas money in hand. If you're logging off this week, three things to set before you go, on Meta and Google:\n\n→ Schedule your sale ads for the 26th\nBuild them now and set the start date, so they go live without you.\n\n→ Take out Christmas dates\nAny ad still saying \"order in time for Christmas\" should stop on the 24th.\n\n→ Keep brand search running\nPeople who saw you in December will search your name in the sales. Make sure you're the one they find.\n\nThen switch off and enjoy it. Merry Christmas from all of us at @Vizz Ads, and thank you for reading this year.",
-      "page_reshare": "The January sales start on Boxing Day. Three things to set before you log off, on Meta and Google. Merry Christmas from Vizz Ads."
+      "page_reshare": "The January sales start on Boxing Day. Three things to set before you log off, on Meta and Google. Merry Christmas from Vizz Ads.",
+      "approved_at": "2026-12-15 17:28"
     },
     {
       "id": "2026-12-22-boxing-day",
@@ -1438,7 +1439,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "awaiting_approval",
+      "status": "approved",
       "images": [
         "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg",
         "posts/2026-12-22-boxing-day/22dec-boxing-day-2.jpg"
@@ -1450,6 +1451,77 @@
       "x_images": [
         "posts/2026-12-22-boxing-day/22dec-boxing-day-1.jpg",
         "posts/2026-12-22-boxing-day/22dec-boxing-day-2.jpg"
+      ],
+      "approved_at": "2026-12-15 17:28"
+    },
+    {
+      "id": "2026-12-25-linkedin-merry-christmas",
+      "code": "25-LI",
+      "when": "2026-12-25 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
+      ],
+      "alt": "Vizz Ads card: Merry Christmas from Vizz Ads.",
+      "linkedin_text": "Merry Christmas from all of us at @Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. It's been our first one, and every comment and message meant a lot.\n\nWe're taking a proper break. Back with new posts on 4 January.",
+      "page_reshare": "Merry Christmas from all of us at Vizz Ads. Thank you for a brilliant first year."
+    },
+    {
+      "id": "2026-12-25-merry-christmas",
+      "code": "25-IGFB",
+      "when": "2026-12-25 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
+      ],
+      "alt": "Vizz Ads card: Merry Christmas from Vizz Ads.",
+      "caption": "Merry Christmas from Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. We're taking a proper break and we'll be back with new posts on 4 January.\n\n#merrychristmas #vizzads",
+      "facebook_caption": "Merry Christmas from Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. We're taking a proper break and we'll be back with new posts on 4 January.",
+      "x_text": "Merry Christmas from Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. Back with new posts on 4 January.",
+      "x_images": [
+        "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-01-linkedin-happy-new-year",
+      "code": "01-LI",
+      "when": "2027-01-01 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
+      ],
+      "alt": "Vizz Ads card: Happy New Year from Vizz Ads.",
+      "linkedin_text": "Happy New Year from all of us at @Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google.\n\nNew posts start again on Monday 4 January. See you then.",
+      "page_reshare": "Happy New Year from all of us at Vizz Ads. Here's to a year of ads that pay their way."
+    },
+    {
+      "id": "2027-01-01-happy-new-year",
+      "code": "01-IGFB",
+      "when": "2027-01-01 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
+      ],
+      "alt": "Vizz Ads card: Happy New Year from Vizz Ads.",
+      "caption": "Happy New Year from Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google. New posts from 4 January.\n\n#happynewyear #vizzads",
+      "facebook_caption": "Happy New Year from Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google. New posts from 4 January.",
+      "x_text": "Happy New Year from Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google. New posts from 4 January.",
+      "x_images": [
+        "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ]
     }
   ]

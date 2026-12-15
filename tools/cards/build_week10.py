@@ -20,3 +20,21 @@ card(p % 2, "navy", "BEFORE THE BREAK",
      items=["Schedule sale ads for the 26th", "Take out Christmas dates",
             "Keep brand search running"],
      closing=["Merry Christmas", "from Vizz Ads."], gradient=True)
+
+# ---- FRI 25 DEC · Christmas greeting (dark)
+p = R + "2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
+os.makedirs(os.path.dirname(p), exist_ok=True)
+card(p, "navy", "25 DECEMBER",
+     ["Merry Christmas"], coral_last="from Vizz Ads.",
+     head_size=72,
+     body=["Thank you for reading,", "sharing and talking ads", "with us this year."],
+     closing=["Back with new posts", "on 4 January."], gradient=True)
+
+# ---- FRI 1 JAN · New Year greeting (light)
+p = R + "2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
+os.makedirs(os.path.dirname(p), exist_ok=True)
+card(p, "cream", "1 JANUARY 2027",
+     ["Happy New Year"], coral_last="from Vizz Ads.",
+     head_size=72,
+     body=["Here's to a year of ads", "that pay their way, on", "Meta and Google."],
+     closing=["New posts from", "4 January."])
