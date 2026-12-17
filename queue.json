@@ -1343,7 +1343,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "17-LI",
       "images": [
         "posts/2026-12-17-keep-refresh-stop/17dec-keep-refresh-stop-1.jpg"
@@ -1351,7 +1351,11 @@
       "alt": "Vizz Ads card: Keep, refresh or stop. Sort every season ad before January.",
       "linkedin_text": "Not every Black Friday and Christmas ad deserves a January.\n\nBefore the new year, sort every season ad into one of three piles, on Meta and Google:\n\n→ Keep\nIt won on a lasting idea: the product, the proof, the problem it solves. Swap the sale line for an everyday one and it carries on into January.\n\n→ Refresh\nThe idea is right but the ad is tired: the same people keep seeing it and clicks are falling. Keep the idea, make a new picture.\n\n→ Stop\nIt only worked because of the discount, or it names a date, Black Friday or Christmas. On Google, that includes sale lines in search ad headlines and sale images in Performance Max.\n\nThese are the same gates every ad passes at @Vizz Ads before more money goes behind it.\n\nWant to see which ideas your rivals are running right now? The Free Competitor Ad Check shows you, in 48 hours: vizzads.com/competitor-ad-check",
       "page_reshare": "Keep, refresh or stop: how to sort every Black Friday and Christmas ad before January, on Meta and Google.",
-      "approved_at": "2026-12-08 12:20"
+      "approved_at": "2026-12-08 12:20",
+      "posted": {
+        "linkedin": "urn:li:share:7539246013719556096"
+      },
+      "posted_at": "2026-12-17 08:32"
     },
     {
       "id": "2026-12-17-keep-refresh-stop",
