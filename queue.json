@@ -1391,7 +1391,7 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "code": "18-LI",
       "images": [
         "posts/2026-12-18-year-end/18dec-year-end-1.jpg"
@@ -1399,7 +1399,11 @@
       "alt": "Vizz Ads card: What we built this year.",
       "linkedin_text": "Vizz Ads started in February. Ten months on, this is what we've built:\n\n→ A Free Competitor Ad Check: your live ads next to up to three rivals', with the three biggest gaps and a test for each, in 48 hours\n→ An Ad Creative Analysis that reads every ad you're running and counts what it says\n→ An Ad Account Deep Audit, with a 90-day plan\n→ A Creative Engine: AI makes the pictures, we set the words in the brand's own fonts\n→ Ad gates and a Monday checklist, so every account is run the same way each week\n\nAll of it now works on Meta and on Google.\n\nThank you to everyone who read, commented or got in touch this year. It made the work better.\n\nIf you'd like to start 2027 knowing where your rivals' ads are ahead of yours, the first step is free: vizzads.com/competitor-ad-check\n\nHave a good Christmas, from all of us at @Vizz Ads.",
       "page_reshare": "Ten months of Vizz Ads: what we built this year, on Meta and Google, and a thank you.",
-      "approved_at": "2026-12-08 12:20"
+      "approved_at": "2026-12-08 12:20",
+      "posted": {
+        "linkedin": "urn:li:share:7539608406165458944"
+      },
+      "posted_at": "2026-12-18 08:32"
     },
     {
       "id": "2026-12-18-year-end",
