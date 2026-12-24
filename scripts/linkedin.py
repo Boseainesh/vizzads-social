@@ -9,6 +9,7 @@ Environment:
 import json
 import os
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import date
 
@@ -110,6 +111,15 @@ def post(text, image_paths, alt=""):
         body["content"] = {"multiImage": {"images": [{"id": i, "altText": alt[:4086]} for i in images[:20]]}}
     _, headers, _ = rest("POST", "posts", body)
     return headers.get("x-restli-id") or headers.get("X-RestLi-Id") or "posted"
+
+
+def comment(post_urn, text):
+    """Add a first comment (e.g. the link) to our own post. Needs w_member_social."""
+    owner, _ = member_urn()
+    enc = urllib.parse.quote(post_urn, safe="")
+    body = {"actor": owner, "object": post_urn, "message": {"text": text}}
+    _, headers, out = rest("POST", f"socialActions/{enc}/comments", body)
+    return headers.get("x-restli-id") or headers.get("X-RestLi-Id") or out.get("id") or "commented"
 
 
 def check():

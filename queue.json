@@ -1554,6 +1554,136 @@
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
       "approved_at": "2026-12-15 18:25"
+    },
+    {
+      "id": "2027-01-04-linkedin-person-on-the-call",
+      "code": "JAN04-LI",
+      "when": "2027-01-04 09:00",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-04-person-on-the-call/04jan-person-on-the-call-1.jpg"
+      ],
+      "alt": "Vizz Ads card: The person on your call is in your account.",
+      "linkedin_text": "The person on your call should be the person in your ad account.\n\nI spent years on the other side of this. A problem comes up on Monday's call, someone writes it down, it gets passed along, and it's fixed on Thursday. If it gets fixed at all.\n\nAt @Vizz Ads, whoever is on your call is in your account. They spot the leak and fix it the same day, so small leaks stay small.\n\nThat's what a fractional growth team means to me: senior hands, start to finish.\n\nWhat's the longest you've waited for a \"quick fix\" from an ad partner?",
+      "linkedin_first_comment": "If you want to see what your rivals are running, the Free Competitor Ad Check is free and takes 48 hours: vizzads.com/competitor-ad-check",
+      "page_reshare": "The person on your call should be the person in your ad account. How we work at Vizz Ads."
+    },
+    {
+      "id": "2027-01-05-linkedin-january-reset",
+      "code": "JAN05-LI",
+      "when": "2027-01-05 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-05-january-reset/05jan-january-reset-1.jpg"
+      ],
+      "alt": "Vizz Ads card: Three things I check after Christmas.",
+      "linkedin_text": "Most ad accounts come back from the break still set up for December.\n\nHere's what I check first, before a single pound goes out in January:\n\n1. Anything still mentioning Christmas or \"order by\" dates. Off.\n2. Budgets. December demand isn't January demand, so I reset them rather than let them run.\n3. Who's bidding on your brand name. Rivals push hardest in the January sales, and it's your cheapest traffic they're after.\n\nTen minutes, on Meta and Google. What's first on your January list?",
+      "linkedin_first_comment": "If you want to see what your rivals are running, the Free Competitor Ad Check is free and takes 48 hours: vizzads.com/competitor-ad-check",
+      "page_reshare": "Three things to check in your ad accounts before you spend in January, on Meta and Google."
+    },
+    {
+      "id": "2027-01-05-january-reset",
+      "code": "JAN05-IGFB",
+      "when": "2027-01-05 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-05-january-reset/05jan-january-reset-1.jpg",
+        "posts/2027-01-05-january-reset/05jan-january-reset-2.jpg"
+      ],
+      "alt": "Vizz Ads carousel: Three things I check after Christmas.",
+      "caption": "Most ad accounts come back from the break still set up for December.\n\nThree things to check before you spend in January:\n1. Turn off anything with Christmas dates\n2. Reset budgets to January demand\n3. Check who bids on your brand name\n\n#metaads #googleads #ukbusiness #ecommerceuk #vizzads",
+      "facebook_caption": "Most ad accounts come back from the break still set up for December.\n\nThree things to check before you spend in January:\n1. Turn off anything with Christmas dates\n2. Reset budgets to January demand\n3. Check who bids on your brand name",
+      "x_text": "Most ad accounts come back from the break still set up for December.\n\nBefore you spend in January:\n→ Turn off anything with Christmas dates\n→ Reset budgets to January demand\n→ Check who bids on your brand name",
+      "x_images": [
+        "posts/2027-01-05-january-reset/05jan-january-reset-1.jpg",
+        "posts/2027-01-05-january-reset/05jan-january-reset-2.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-07-linkedin-rivals-first",
+      "code": "JAN07-LI",
+      "when": "2027-01-07 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-07-rivals-first/07jan-rivals-first-1.jpg"
+      ],
+      "alt": "Vizz Ads card: I read your rivals' ads before I touch yours.",
+      "linkedin_text": "I read your rivals' ads before I touch yours.\n\nYour customers see their ads right next to yours. So before I open an account, I look at what everyone else is running. It tells me three things:\n\n→ What customers are comparing you with\n→ Which claims are already taken\n→ The angle nobody is using yet\n\nThen I open your account, and the fixes are usually obvious.\n\nDo you check what your rivals are running, or is it a blind spot?",
+      "linkedin_first_comment": "If you want to see what your rivals are running, the Free Competitor Ad Check is free and takes 48 hours: vizzads.com/competitor-ad-check",
+      "page_reshare": "Why we read your rivals' ads before we touch yours, on Meta and Google."
+    },
+    {
+      "id": "2027-01-07-rivals-first",
+      "code": "JAN07-IGFB",
+      "when": "2027-01-07 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-07-rivals-first/07jan-rivals-first-1.jpg",
+        "posts/2027-01-07-rivals-first/07jan-rivals-first-2.jpg"
+      ],
+      "alt": "Vizz Ads carousel: I read your rivals' ads before I touch yours.",
+      "caption": "I read your rivals' ads before I touch yours.\n\nIt tells me what customers compare you with, which claims are taken, and the angle nobody is using.\n\n#metaads #googleads #ukbusiness #ecommerceuk #vizzads",
+      "facebook_caption": "I read your rivals' ads before I touch yours.\n\nIt tells me what customers compare you with, which claims are taken, and the angle nobody is using.",
+      "x_text": "I read your rivals' ads before I touch yours.\n\nIt tells me:\n→ What customers compare you with\n→ Which claims are already taken\n→ The angle nobody is using",
+      "x_images": [
+        "posts/2027-01-07-rivals-first/07jan-rivals-first-1.jpg",
+        "posts/2027-01-07-rivals-first/07jan-rivals-first-2.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-08-linkedin-brand-name-gap",
+      "code": "JAN08-LI",
+      "when": "2027-01-08 08:30",
+      "platforms": [
+        "linkedin"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-08-brand-name-gap/08jan-brand-name-gap-1.jpg"
+      ],
+      "alt": "Vizz Ads card: Rivals are bidding on your brand name.",
+      "linkedin_text": "The gap I find most often in a competitor check: a rival bidding on your brand name.\n\nSomeone searches for you by name, ready to buy. And a rival's ad sits above your own site.\n\nIt's easy to miss because your own reports look fine. You only see it when you search for yourself, or read the ad library.\n\nEasy to fix once you know. Have you searched your own brand name lately?",
+      "linkedin_first_comment": "We check this in the Free Competitor Ad Check, along with your rivals' live ads on Meta and Google. Free, in 48 hours: vizzads.com/competitor-ad-check",
+      "page_reshare": "The gap we find most often: rivals bidding on your brand name. Free Competitor Ad Check, in 48 hours."
+    },
+    {
+      "id": "2027-01-08-brand-name-gap",
+      "code": "JAN08-IGFB",
+      "when": "2027-01-08 09:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "status": "awaiting_approval",
+      "images": [
+        "posts/2027-01-08-brand-name-gap/08jan-brand-name-gap-1.jpg",
+        "posts/2027-01-08-brand-name-gap/08jan-brand-name-gap-2.jpg"
+      ],
+      "alt": "Vizz Ads carousel: Rivals are bidding on your brand name. Free Competitor Ad Check.",
+      "caption": "The gap I find most often: a rival bidding on your brand name.\n\nSomeone searches for you, ready to buy, and a rival's ad sits above your own site. Easy to miss, easy to fix.\n\nFree Competitor Ad Check, in 48 hours. Link in bio.\n\n#googleads #metaads #ukbusiness #ecommerceuk #vizzads",
+      "facebook_caption": "The gap I find most often: a rival bidding on your brand name.\n\nSomeone searches for you, ready to buy, and a rival's ad sits above your own site. Easy to miss, easy to fix.\n\nFree Competitor Ad Check, in 48 hours: vizzads.com/competitor-ad-check",
+      "x_text": "The gap I find most often: a rival bidding on your brand name.\n\nSomeone searches for you, ready to buy, and a rival's ad sits above your own site.\n\nEasy to miss. Easy to fix. Free check in the reply.",
+      "x_images": [
+        "posts/2027-01-08-brand-name-gap/08jan-brand-name-gap-1.jpg",
+        "posts/2027-01-08-brand-name-gap/08jan-brand-name-gap-2.jpg"
+      ]
     }
   ]
 }

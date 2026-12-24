@@ -12,6 +12,12 @@ Environment:
   RAW_BASE         Public base URL for repo files (raw.githubusercontent.com/...).
   DRY_RUN          "1" to print what would happen without posting.
   ONLY_ID          Optional: post only this queue id, regardless of its time (for tests).
+
+Queue entries may carry "linkedin_first_comment": text (usually the link) that is added as the
+first comment on the LinkedIn post right after it goes out (from Jan 2027, links go there, not in
+the post). If the comment fails, the post still counts as posted and the run is marked failed so
+it shows up; add the comment by hand. (Instagram and Facebook comments need extra permissions we
+don't have, so those captions carry no link.)
 """
 import json
 import os
@@ -134,6 +140,22 @@ def main():
             except Exception as e:  # keep going with the other platform
                 failed = True
                 print(f"   {platform}: FAILED: {e}")
+
+        fc = p.get("linkedin_first_comment")
+        if fc and "linkedin" in p["platforms"] and "linkedin_comment" not in done:
+            if DRY:
+                print(f"   linkedin first comment: DRY RUN, would add: {fc!r}")
+            elif "linkedin" in done:
+                try:
+                    import linkedin
+                    time.sleep(5)
+                    cid = linkedin.comment(done["linkedin"], fc)
+                    done["linkedin_comment"] = cid
+                    changed = True
+                    print(f"   linkedin first comment: added, id {cid}")
+                except Exception as e:
+                    failed = True
+                    print(f"   linkedin first comment: FAILED: {e}")
 
         if not DRY and all(pl in done for pl in p["platforms"]):
             p["status"] = "posted"
