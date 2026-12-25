@@ -1488,14 +1488,18 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
       ],
       "alt": "Vizz Ads festive card: Merry Christmas from Vizz Ads.",
       "linkedin_text": "Merry Christmas from all of us at @Vizz Ads.\n\nThank you for reading, sharing and talking ads with us this year. It's been our first one, and every comment and message meant a lot.\n\nWe're taking a proper break. Back with new posts on 4 January.",
       "page_reshare": "Merry Christmas from all of us at Vizz Ads. Thank you for a brilliant first year.",
-      "approved_at": "2026-12-15 18:25"
+      "approved_at": "2026-12-15 18:25",
+      "posted": {
+        "linkedin": "urn:li:share:7542145137410297856"
+      },
+      "posted_at": "2026-12-25 08:32"
     },
     {
       "id": "2026-12-25-merry-christmas",
