@@ -1509,7 +1509,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
       ],
@@ -1520,7 +1520,12 @@
       "x_images": [
         "posts/2026-12-25-merry-christmas/25dec-merry-christmas.jpg"
       ],
-      "approved_at": "2026-12-15 18:25"
+      "approved_at": "2026-12-15 18:25",
+      "posted": {
+        "instagram": "17913302007332355",
+        "facebook": "122195672378977882"
+      },
+      "posted_at": "2026-12-25 09:03"
     },
     {
       "id": "2027-01-01-linkedin-happy-new-year",
