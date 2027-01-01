@@ -1556,7 +1556,7 @@
         "instagram",
         "facebook"
       ],
-      "status": "approved",
+      "status": "posted",
       "images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
@@ -1567,7 +1567,12 @@
       "x_images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
-      "approved_at": "2026-12-15 18:25"
+      "approved_at": "2026-12-15 18:25",
+      "posted": {
+        "instagram": "18202325287394398",
+        "facebook": "122196754412977882"
+      },
+      "posted_at": "2027-01-01 09:03"
     },
     {
       "id": "2027-01-04-linkedin-person-on-the-call",
