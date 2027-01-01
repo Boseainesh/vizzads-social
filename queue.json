@@ -1535,14 +1535,18 @@
       "platforms": [
         "linkedin"
       ],
-      "status": "approved",
+      "status": "posted",
       "images": [
         "posts/2027-01-01-happy-new-year/01jan-happy-new-year.jpg"
       ],
       "alt": "Vizz Ads festive card: Happy New Year from Vizz Ads.",
       "linkedin_text": "Happy New Year from all of us at @Vizz Ads.\n\nHere's to a year of ads that pay their way, on Meta and Google.\n\nNew posts start again on Monday 4 January. See you then.",
       "page_reshare": "Happy New Year from all of us at Vizz Ads. Here's to a year of ads that pay their way.",
-      "approved_at": "2026-12-15 18:25"
+      "approved_at": "2026-12-15 18:25",
+      "posted": {
+        "linkedin": "urn:li:share:7544681850947072001"
+      },
+      "posted_at": "2027-01-01 08:32"
     },
     {
       "id": "2027-01-01-happy-new-year",
